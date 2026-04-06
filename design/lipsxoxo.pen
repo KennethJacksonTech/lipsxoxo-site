@@ -1,0 +1,5938 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "928WQ",
+      "x": 0,
+      "y": 0,
+      "name": "Home",
+      "width": 1280,
+      "fill": "#F5F2E9",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "sfuDV",
+          "name": "Navigation",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "padding": [
+            20,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "zQYCu",
+              "name": "logo",
+              "fill": "#2D2926",
+              "content": "LEE BLAKENEY",
+              "fontFamily": "Playfair Display",
+              "fontSize": 22,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "g5ZiQ",
+              "name": "navLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kFmgf",
+                  "name": "nl1",
+                  "fill": "#7D6B3D",
+                  "content": "HOME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "Ai2Rv",
+                  "name": "nl2",
+                  "fill": "#5E5954",
+                  "content": "NEWS",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "y8DRA",
+                  "name": "nl3",
+                  "fill": "#5E5954",
+                  "content": "GALLERY",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "0MpCd",
+                  "name": "nl4",
+                  "fill": "#5E5954",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LtIFd",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 500,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#2D2926",
+                "position": 0
+              },
+              {
+                "color": "#3D3632",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            80,
+            60
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "iSj58",
+              "name": "heroLabel",
+              "fill": "#7D6B3D",
+              "content": "CELEBRATE ART",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "SRknM",
+              "name": "heroTitle",
+              "fill": "#F5F2E9",
+              "content": "Welcome to My Gallery",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 52,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "ymC7v",
+              "name": "heroSub",
+              "fill": "#DCD8CB",
+              "textGrowth": "fixed-width",
+              "width": 700,
+              "content": "Rural landscapes, plein air paintings, and the beauty of the Texas prairie — from the headwaters of Palo Duro Canyon",
+              "lineHeight": 1.7,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 17
+            },
+            {
+              "type": "frame",
+              "id": "NZrwF",
+              "name": "heroBtn",
+              "fill": "#7D6B3D",
+              "cornerRadius": 4,
+              "padding": [
+                14,
+                32
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "K1fWQ",
+                  "name": "heroBtnTxt",
+                  "fill": "#F5F2E9",
+                  "content": "VIEW GALLERY",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "dRjkA",
+          "name": "About Section",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "gap": 40,
+          "padding": 60,
+          "children": [
+            {
+              "type": "frame",
+              "id": "wphyI",
+              "name": "Portrait",
+              "width": 320,
+              "height": 400,
+              "fill": "#DCD8CB",
+              "cornerRadius": 8,
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#DCD8CB"
+              }
+            },
+            {
+              "type": "frame",
+              "id": "0O6sy",
+              "name": "About Text",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "4qGRb",
+                  "name": "aboutLabel",
+                  "fill": "#7D6B3D",
+                  "content": "ABOUT THE ARTIST",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "text",
+                  "id": "BE4Q6",
+                  "name": "aboutTitle",
+                  "fill": "#2D2926",
+                  "content": "Lee Blakeney",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 36,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "hNROU",
+                  "name": "aboutSubtitle",
+                  "fill": "#5E5954",
+                  "content": "Painter · Creekwood Ranch · Palo Duro Canyon, Texas",
+                  "fontFamily": "Inter",
+                  "fontSize": 16
+                },
+                {
+                  "type": "text",
+                  "id": "I5yMf",
+                  "name": "aboutBody",
+                  "fill": "#5E5954",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Lee Blakeney has studied art almost all of her life, with a deep appreciation for rural living evident in every brushstroke. She paints outdoors regularly at her ranch in the headwaters of Palo Duro Canyon, where she and her husband Tom reside. Horses, cattle, the Prairie Dog Town Fork of the Red River, and all of God's creations produce a rich palette of inspiration.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                },
+                {
+                  "type": "text",
+                  "id": "UA11H",
+                  "name": "aboutStudio",
+                  "fill": "#5E5954",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "The Creekwood Ranch studio has been active for over 50 years, featuring stone fireplaces, rock steps, and a large art library.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontStyle": "italic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LJIVR",
+          "name": "Featured Artwork",
+          "width": "fill_container",
+          "fill": "#EDE8DC",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 60,
+          "children": [
+            {
+              "type": "text",
+              "id": "FpDeq",
+              "name": "artLabel",
+              "fill": "#7D6B3D",
+              "content": "FEATURED WORK",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "MVOtP",
+              "name": "artTitle",
+              "fill": "#2D2926",
+              "content": "From the Easel",
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "u2bFn",
+              "name": "Art Row 1",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "shghI",
+                  "name": "a1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jZzek",
+                      "name": "a1img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "6Wx0C",
+                      "name": "a1t",
+                      "fill": "#2D2926",
+                      "content": "Girl with Violin",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nIIPC",
+                  "name": "a2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MqPp5",
+                      "name": "a2img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "cuYCy",
+                      "name": "a2t",
+                      "fill": "#2D2926",
+                      "content": "Church at Canoncita",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6ZTHs",
+                  "name": "a3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JXuep",
+                      "name": "a3img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "AnvA6",
+                      "name": "a3t",
+                      "fill": "#2D2926",
+                      "content": "Joy In The Morning",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "af7Ih",
+              "name": "Art Row 2",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "5UKC8",
+                  "name": "a4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ueF9y",
+                      "name": "a4img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "CSGQB",
+                      "name": "a4t",
+                      "fill": "#2D2926",
+                      "content": "Santa Fe Plein Aire",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dFEI6",
+                  "name": "a5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rfi2c",
+                      "name": "a5img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "XXh54",
+                      "name": "a5t",
+                      "fill": "#2D2926",
+                      "content": "White Chapel",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pNNJs",
+                  "name": "a6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CfnLW",
+                      "name": "a6img",
+                      "width": "fill_container",
+                      "height": 220,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "FUH4H",
+                      "name": "a6t",
+                      "fill": "#2D2926",
+                      "content": "Blue Green on Lake Tahoe",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CO3oh",
+              "name": "viewAllBtn",
+              "cornerRadius": 4,
+              "stroke": {
+                "align": "inside",
+                "thickness": 2,
+                "fill": "#7D6B3D"
+              },
+              "padding": [
+                14,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gqOB9",
+                  "name": "viewAllTxt",
+                  "fill": "#7D6B3D",
+                  "content": "VIEW ALL ARTWORK",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600",
+                  "letterSpacing": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WzHxj",
+          "name": "Recent News",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 60,
+          "children": [
+            {
+              "type": "text",
+              "id": "QmOFz",
+              "name": "newsLabel",
+              "fill": "#7D6B3D",
+              "content": "LATEST NEWS",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "a6v1e",
+              "name": "newsTitle",
+              "fill": "#2D2926",
+              "content": "From the Studio",
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "5Qo7n",
+              "name": "newsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CMiws",
+                  "name": "nc1",
+                  "width": "fill_container",
+                  "fill": "#EDE8DC",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "TwXbE",
+                      "name": "nc1img",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "LK1xO",
+                      "name": "nc1date",
+                      "fill": "#7D6B3D",
+                      "content": "February 5, 2026",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pDtti",
+                      "name": "nc1title",
+                      "fill": "#2D2926",
+                      "content": "February is Here!",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CRuey",
+                      "name": "nc1body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Recovery updates and reflections on the new year ahead from the studio...",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SN1zR",
+                  "name": "nc2",
+                  "width": "fill_container",
+                  "fill": "#EDE8DC",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4WKpV",
+                      "name": "nc2img",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "x1stn",
+                      "name": "nc2date",
+                      "fill": "#7D6B3D",
+                      "content": "December 4, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "onycA",
+                      "name": "nc2title",
+                      "fill": "#2D2926",
+                      "content": "November Slipped by at Mach Speed",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q2Azi",
+                      "name": "nc2body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Autumn colors across New Mexico and Texas inspired a burst of new work...",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cpkrU",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "IKSIk",
+              "name": "fName",
+              "fill": "#F5F2E9",
+              "content": "Lee Blakeney",
+              "fontFamily": "Playfair Display",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "gTzBt",
+              "name": "fLinks",
+              "fill": "#5E5954",
+              "content": "HOME  ·  NEWS  ·  GALLERY  ·  CONTACT",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "DPXlb",
+              "name": "fLoc",
+              "fill": "#5E5954",
+              "content": "Creekwood Ranch · Palo Duro Canyon, Texas",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "n3rP4",
+              "name": "fCopy",
+              "fill": "#5E5954",
+              "content": "© 2026 Lee Blakeney. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "6RM3d",
+              "name": "fCredit",
+              "fill": "#5E5954",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Bpf5L",
+      "x": 1400,
+      "y": 0,
+      "name": "News",
+      "width": 1280,
+      "fill": "#F5F2E9",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "pueTz",
+          "name": "Navigation",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "padding": [
+            20,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "aDU5K",
+              "name": "nlogo",
+              "fill": "#2D2926",
+              "content": "LEE BLAKENEY",
+              "fontFamily": "Playfair Display",
+              "fontSize": 22,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "l76JW",
+              "name": "nnl",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OXKFp",
+                  "name": "nnl1",
+                  "fill": "#5E5954",
+                  "content": "HOME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "TRWNn",
+                  "name": "nnl2",
+                  "fill": "#7D6B3D",
+                  "content": "NEWS",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "hFeiT",
+                  "name": "nnl3",
+                  "fill": "#5E5954",
+                  "content": "GALLERY",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "bFlzC",
+                  "name": "nnl4",
+                  "fill": "#5E5954",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "OsRRL",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "QEgx6",
+              "name": "nhlabel",
+              "fill": "#7D6B3D",
+              "content": "NEWS & UPDATES",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "sxSR9",
+              "name": "nhtitle",
+              "fill": "#F5F2E9",
+              "content": "From the Studio",
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "RxmKF",
+              "name": "nhsub",
+              "fill": "#DCD8CB",
+              "content": "Art events, plein air adventures, and life at the ranch",
+              "fontFamily": "Inter",
+              "fontSize": 17
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "6tmNF",
+          "name": "Posts",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            60,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "LNOeJ",
+              "name": "p1",
+              "width": "fill_container",
+              "fill": "#EDE8DC",
+              "cornerRadius": 8,
+              "gap": 32,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e0Dkx",
+                  "name": "p1img",
+                  "width": 280,
+                  "height": 200,
+                  "fill": "#DCD8CB",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "ArNmk",
+                  "name": "p1text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "d6pAm",
+                      "name": "p1date",
+                      "fill": "#7D6B3D",
+                      "content": "February 5, 2026",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q2kSt",
+                      "name": "p1title",
+                      "fill": "#2D2926",
+                      "content": "February is Here!",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 24,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HUg0k",
+                      "name": "p1body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "I apologize for missing your note back in January — I was recovering from a new hip. Things are improving and I'm looking forward to getting back to the easel and the plein air trail.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "D35eq",
+                      "name": "p1link",
+                      "fill": "#7D6B3D",
+                      "content": "Read More →",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Ys9iW",
+              "name": "p2",
+              "width": "fill_container",
+              "fill": "#EDE8DC",
+              "cornerRadius": 8,
+              "gap": 32,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bNvGN",
+                  "name": "p2img",
+                  "width": 280,
+                  "height": 200,
+                  "fill": "#DCD8CB",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "Mp28V",
+                  "name": "p2text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aAmid",
+                      "name": "p2date",
+                      "fill": "#7D6B3D",
+                      "content": "December 4, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Zcyqj",
+                      "name": "p2title",
+                      "fill": "#2D2926",
+                      "content": "November Slipped by at Mach Speed",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 24,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3bqFz",
+                      "name": "p2body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "The colors of autumn exploded across New Mexico and Texas, inspiring me to grab a paintbrush. Attended my grandson's performance at the International Western Music Association in Albuquerque.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "7gARw",
+                      "name": "p2link",
+                      "fill": "#7D6B3D",
+                      "content": "Read More →",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2Ul9a",
+              "name": "p3",
+              "width": "fill_container",
+              "fill": "#EDE8DC",
+              "cornerRadius": 8,
+              "gap": 32,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RkBiE",
+                  "name": "p3img",
+                  "width": 280,
+                  "height": 200,
+                  "fill": "#DCD8CB",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "Jonjy",
+                  "name": "p3text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "b0W48",
+                      "name": "p3date",
+                      "fill": "#7D6B3D",
+                      "content": "October 28, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jT9cD",
+                      "name": "p3title",
+                      "fill": "#2D2926",
+                      "content": "Fall Color",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 24,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "0TaFB",
+                      "name": "p3body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "October has been a very color-filled month with a class in the fall colors featuring artist Qiang Huang. The gardens were bursting with inspiration.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "8SOYd",
+                      "name": "p3link",
+                      "fill": "#7D6B3D",
+                      "content": "Read More →",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "dvD2h",
+              "name": "p4",
+              "width": "fill_container",
+              "fill": "#EDE8DC",
+              "cornerRadius": 8,
+              "gap": 32,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fHPyY",
+                  "name": "p4img",
+                  "width": 280,
+                  "height": 200,
+                  "fill": "#DCD8CB",
+                  "cornerRadius": 8
+                },
+                {
+                  "type": "frame",
+                  "id": "A3Sd3",
+                  "name": "p4text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R8GNe",
+                      "name": "p4date",
+                      "fill": "#7D6B3D",
+                      "content": "October 3, 2025",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AuQ8n",
+                      "name": "p4title",
+                      "fill": "#2D2926",
+                      "content": "Santa Fe Plein Aire",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 24,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "POxsB",
+                      "name": "p4body",
+                      "fill": "#5E5954",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A heartfelt thank you to each of you who has joined my email list. Highlights from the Friday Night Art Walk in Santa Fe.",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 15
+                    },
+                    {
+                      "type": "text",
+                      "id": "B08Yz",
+                      "name": "p4link",
+                      "fill": "#7D6B3D",
+                      "content": "Read More →",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "B70fq",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "n6lOp",
+              "name": "nfName",
+              "fill": "#F5F2E9",
+              "content": "Lee Blakeney",
+              "fontFamily": "Playfair Display",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "DnKCF",
+              "name": "nfLinks",
+              "fill": "#5E5954",
+              "content": "HOME  ·  NEWS  ·  GALLERY  ·  CONTACT",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "vKBoX",
+              "name": "nfLoc",
+              "fill": "#5E5954",
+              "content": "Creekwood Ranch · Palo Duro Canyon, Texas",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "gCRdE",
+              "name": "nfCopy",
+              "fill": "#5E5954",
+              "content": "© 2026 Lee Blakeney. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "6Sxto",
+              "name": "nfCredit",
+              "fill": "#5E5954",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "JfQ1b",
+      "x": 2800,
+      "y": 0,
+      "name": "Gallery",
+      "width": 1280,
+      "fill": "#F5F2E9",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "rwbBw",
+          "name": "Navigation",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "padding": [
+            20,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Yc8NN",
+              "name": "glogo",
+              "fill": "#2D2926",
+              "content": "LEE BLAKENEY",
+              "fontFamily": "Playfair Display",
+              "fontSize": 22,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "0rBAv",
+              "name": "gnl",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lyTCH",
+                  "name": "gnl1",
+                  "fill": "#5E5954",
+                  "content": "HOME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "ICQPe",
+                  "name": "gnl2",
+                  "fill": "#5E5954",
+                  "content": "NEWS",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "JVDGh",
+                  "name": "gnl3",
+                  "fill": "#7D6B3D",
+                  "content": "GALLERY",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "gqmuK",
+                  "name": "gnl4",
+                  "fill": "#5E5954",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CcRJG",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "apUk9",
+              "name": "ghlabel",
+              "fill": "#7D6B3D",
+              "content": "PORTFOLIO",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "LUdpJ",
+              "name": "ghtitle",
+              "fill": "#F5F2E9",
+              "content": "Gallery",
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "aT4g1",
+              "name": "ghsub",
+              "fill": "#DCD8CB",
+              "content": "Paintings, pastels, and plein air works from the Texas prairie and beyond",
+              "fontFamily": "Inter",
+              "fontSize": 17
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Np4w5",
+          "name": "Gallery Grid",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": 60,
+          "children": [
+            {
+              "type": "frame",
+              "id": "0ixWX",
+              "name": "gr1",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "d5qux",
+                  "name": "g1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "se7ks",
+                      "name": "g1i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "osTb8",
+                      "name": "g1t",
+                      "fill": "#2D2926",
+                      "content": "Girl with Violin",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OfemR",
+                  "name": "g2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "aOX39",
+                      "name": "g2i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "vLQhF",
+                      "name": "g2t",
+                      "fill": "#2D2926",
+                      "content": "Church at Canoncita",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GUK9S",
+                  "name": "g3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZOnQT",
+                      "name": "g3i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "0VkXm",
+                      "name": "g3t",
+                      "fill": "#2D2926",
+                      "content": "Joy In The Morning",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MiEeY",
+                  "name": "g4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VJBgF",
+                      "name": "g4i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "irlsl",
+                      "name": "g4t",
+                      "fill": "#2D2926",
+                      "content": "Santa Fe Plein Aire",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cIAK4",
+              "name": "gr2",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xkG15",
+                  "name": "g5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "x4F15",
+                      "name": "g5i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Vvcx6",
+                      "name": "g5t",
+                      "fill": "#2D2926",
+                      "content": "White Chapel",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YLi3U",
+                  "name": "g6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SNk3p",
+                      "name": "g6i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "p4LHr",
+                      "name": "g6t",
+                      "fill": "#2D2926",
+                      "content": "Blue Green on Lake Tahoe",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OBmbS",
+                  "name": "g7",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rmHGo",
+                      "name": "g7i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "1DIMU",
+                      "name": "g7t",
+                      "fill": "#2D2926",
+                      "content": "Canyon Sunset",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ys32r",
+                  "name": "g8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Cqyyk",
+                      "name": "g8i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "5fb3S",
+                      "name": "g8t",
+                      "fill": "#2D2926",
+                      "content": "Horse",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nLQ6H",
+              "name": "gr3",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xqmo6",
+                  "name": "g9",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RcV8P",
+                      "name": "g9i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "OX0WV",
+                      "name": "g9t",
+                      "fill": "#2D2926",
+                      "content": "Bird Pastel",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pgcGU",
+                  "name": "g10",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "20fkf",
+                      "name": "g10i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "pS3g1",
+                      "name": "g10t",
+                      "fill": "#2D2926",
+                      "content": "Pasture Bouquet",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i8cAm",
+                  "name": "g11",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e1rTS",
+                      "name": "g11i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "BnQt2",
+                      "name": "g11t",
+                      "fill": "#2D2926",
+                      "content": "Untitled Landscape",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "d4BYO",
+                  "name": "g12",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JYDaE",
+                      "name": "g12i",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#DCD8CB",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ebbhe",
+                      "name": "g12t",
+                      "fill": "#2D2926",
+                      "content": "Untitled Floral",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EyTEl",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "I3bwn",
+              "name": "gfName",
+              "fill": "#F5F2E9",
+              "content": "Lee Blakeney",
+              "fontFamily": "Playfair Display",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "6WCO9",
+              "name": "gfLinks",
+              "fill": "#5E5954",
+              "content": "HOME  ·  NEWS  ·  GALLERY  ·  CONTACT",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "mTWum",
+              "name": "gfLoc",
+              "fill": "#5E5954",
+              "content": "Creekwood Ranch · Palo Duro Canyon, Texas",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "XsLoI",
+              "name": "gfCopy",
+              "fill": "#5E5954",
+              "content": "© 2026 Lee Blakeney. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "oFXRI",
+              "name": "gfCredit",
+              "fill": "#5E5954",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "dWXuk",
+      "x": 4200,
+      "y": 0,
+      "name": "Contact",
+      "width": 1280,
+      "fill": "#F5F2E9",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UvvyI",
+          "name": "Navigation",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "padding": [
+            20,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "fRqq5",
+              "name": "clogo",
+              "fill": "#2D2926",
+              "content": "LEE BLAKENEY",
+              "fontFamily": "Playfair Display",
+              "fontSize": 22,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "CRwLH",
+              "name": "cnl",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "2bV57",
+                  "name": "cnl1",
+                  "fill": "#5E5954",
+                  "content": "HOME",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "FgJpm",
+                  "name": "cnl2",
+                  "fill": "#5E5954",
+                  "content": "NEWS",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "euDbD",
+                  "name": "cnl3",
+                  "fill": "#5E5954",
+                  "content": "GALLERY",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "40Zgx",
+                  "name": "cnl4",
+                  "fill": "#7D6B3D",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5Cqkk",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 60,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "6595o",
+              "name": "chlabel",
+              "fill": "#7D6B3D",
+              "content": "GET IN TOUCH",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "IklXe",
+              "name": "chtitle",
+              "fill": "#F5F2E9",
+              "content": "Contact Me",
+              "fontFamily": "Playfair Display",
+              "fontSize": 48,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "0q4KC",
+              "name": "chsub",
+              "fill": "#DCD8CB",
+              "content": "Inquiries about artwork, commissions, and exhibitions",
+              "fontFamily": "Inter",
+              "fontSize": 17
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RuZ0r",
+          "name": "Contact Body",
+          "width": "fill_container",
+          "fill": "#F5F2E9",
+          "gap": 40,
+          "padding": [
+            60,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "P3JmN",
+              "name": "Form",
+              "width": "fill_container",
+              "fill": "#EDE8DC",
+              "cornerRadius": 8,
+              "layout": "vertical",
+              "gap": 20,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "25qYC",
+                  "name": "formTitle",
+                  "fill": "#2D2926",
+                  "content": "Send a Message",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 24,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "8E0V9",
+                  "name": "nameField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ATO68",
+                      "name": "nameLabel",
+                      "fill": "#5E5954",
+                      "content": "Name",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a4vln",
+                      "name": "nameInput",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F5F2E9",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#DCD8CB"
+                      },
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UZBKx",
+                          "name": "namePlace",
+                          "fill": "#A39E94",
+                          "content": "Your name",
+                          "fontFamily": "Inter",
+                          "fontSize": 15
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6r3TI",
+                  "name": "emailField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m5pBZ",
+                      "name": "emailLabel",
+                      "fill": "#5E5954",
+                      "content": "Email",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GxSig",
+                      "name": "emailInput",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#F5F2E9",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#DCD8CB"
+                      },
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Pprp0",
+                          "name": "emailPlace",
+                          "fill": "#A39E94",
+                          "content": "Your email address",
+                          "fontFamily": "Inter",
+                          "fontSize": 15
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5cVtI",
+                  "name": "msgField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MHWA7",
+                      "name": "msgLabel",
+                      "fill": "#5E5954",
+                      "content": "Message",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sbZNN",
+                      "name": "msgInput",
+                      "width": "fill_container",
+                      "height": 140,
+                      "fill": "#F5F2E9",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#DCD8CB"
+                      },
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rezRq",
+                          "name": "msgPlace",
+                          "fill": "#A39E94",
+                          "content": "Your message...",
+                          "fontFamily": "Inter",
+                          "fontSize": 15
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ca8Qt",
+                  "name": "submitBtn",
+                  "width": "fill_container",
+                  "fill": "#7D6B3D",
+                  "cornerRadius": 4,
+                  "padding": [
+                    14,
+                    32
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Rs9AW",
+                      "name": "submitTxt",
+                      "fill": "#F5F2E9",
+                      "content": "SEND MESSAGE",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gt4No",
+              "name": "Contact Info",
+              "width": 360,
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                32,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MIA4O",
+                  "name": "infoTitle",
+                  "fill": "#2D2926",
+                  "content": "Contact Information",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 24,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "text",
+                  "id": "1b767",
+                  "name": "infoDesc",
+                  "fill": "#5E5954",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Reach out for artwork inquiries, commissions, exhibition opportunities, or just to say hello.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 15
+                },
+                {
+                  "type": "frame",
+                  "id": "CXhs7",
+                  "name": "locBlock",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "5pSVm",
+                      "name": "locIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "map-pin",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D6B3D"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qkOs4",
+                      "name": "locText",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VnLfe",
+                          "name": "locLabel",
+                          "fill": "#2D2926",
+                          "content": "Location",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JCskk",
+                          "name": "locVal",
+                          "fill": "#5E5954",
+                          "content": "Creekwood Ranch, Palo Duro Canyon, TX",
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tc40n",
+                  "name": "artBlock",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "axC59",
+                      "name": "artIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "palette",
+                      "iconFontFamily": "lucide",
+                      "fill": "#7D6B3D"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UMMCE",
+                      "name": "artText",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "cZ6lX",
+                          "name": "artLabel",
+                          "fill": "#2D2926",
+                          "content": "Medium",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "o9mqI",
+                          "name": "artVal",
+                          "fill": "#5E5954",
+                          "content": "Oil, Pastel, Plein Air",
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "QRrlD",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#2D2926",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            40,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "0Cc2b",
+              "name": "cfName",
+              "fill": "#F5F2E9",
+              "content": "Lee Blakeney",
+              "fontFamily": "Playfair Display",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "C85kD",
+              "name": "cfLinks",
+              "fill": "#5E5954",
+              "content": "HOME  ·  NEWS  ·  GALLERY  ·  CONTACT",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "fGi6Y",
+              "name": "cfLoc",
+              "fill": "#5E5954",
+              "content": "Creekwood Ranch · Palo Duro Canyon, Texas",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "ZhUAS",
+              "name": "cfCopy",
+              "fill": "#5E5954",
+              "content": "© 2026 Lee Blakeney. All rights reserved.",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            },
+            {
+              "type": "text",
+              "id": "Nzsus",
+              "name": "cfCredit",
+              "fill": "#5E5954",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "cjrc7",
+      "x": 5680,
+      "y": 0,
+      "name": "LipsXOXO-Home",
+      "width": 1440,
+      "fill": "#FDFBF7",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "VIOLl",
+          "name": "Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "rjkM9",
+              "name": "logo",
+              "fill": "#C5A55A",
+              "content": "LipsXOXO",
+              "fontFamily": "Playfair Display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "X6fr6",
+              "name": "navLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "GZgxj",
+                  "fill": "#FFFFFF",
+                  "content": "PRODUCTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "j6D9V",
+                  "fill": "#FFFFFF",
+                  "content": "COLLECTIONS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "gURB0",
+                  "fill": "#FFFFFF",
+                  "content": "THE SCIENCE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "mDDoX",
+                  "fill": "#FFFFFF",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bmkIB",
+          "name": "Hero",
+          "width": "fill_container",
+          "height": 560,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2A4A",
+                "position": 0
+              },
+              {
+                "color": "#2A3F6B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "JKNN9",
+              "name": "eyebrow",
+              "fill": "#C5A55A",
+              "content": "INDEPENDENT SENESCENCE DISTRIBUTOR",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "cSEUh",
+              "name": "headline",
+              "fill": "#FFFFFF",
+              "textGrowth": "fixed-width",
+              "width": 900,
+              "content": "Long-Lasting Beauty,\nPowered by Science",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 56,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Lf4mT",
+              "name": "subtitle",
+              "fill": "#F5F0E8",
+              "textGrowth": "fixed-width",
+              "width": 700,
+              "content": "Discover SeneGence's revolutionary anti-aging skincare, cosmetics, and the iconic LipSense lip color system — products that truly last.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18
+            },
+            {
+              "type": "frame",
+              "id": "jHWwU",
+              "name": "heroCta",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "SleST",
+                  "name": "btn1",
+                  "fill": "#C44569",
+                  "cornerRadius": 4,
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "E73OE",
+                      "fill": "#FFFFFF",
+                      "content": "Shop Products",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0gHzi",
+                  "name": "btn2",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#C5A55A"
+                  },
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HDzIL",
+                      "fill": "#C5A55A",
+                      "content": "Book a Demo",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MLGYq",
+          "name": "Categories",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            60
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "neB04",
+              "name": "catTitle",
+              "fill": "#1B2A4A",
+              "content": "Explore Our Collections",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "zqMsT",
+              "name": "CategoryGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7hj41",
+                  "name": "cat1",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Uciqh",
+                      "name": "cat1img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1774926493682.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wWbnW",
+                      "name": "cat1text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "X44iM",
+                          "fill": "#1B2A4A",
+                          "content": "Skincare",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gvDOj",
+                          "fill": "#5A6378",
+                          "content": "Anti-aging powered by SenePlex",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gsMDk",
+          "name": "Categories",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            60
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "sCzRt",
+              "name": "catTitle",
+              "fill": "#1B2A4A",
+              "content": "Explore Our Collections",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "wmFHk",
+              "name": "CategoryGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Urkpj",
+                  "name": "cat1",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tK4Me",
+                      "name": "cat1img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1774926528221.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Vc8nk",
+                      "name": "cat1text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oTEsC",
+                          "fill": "#1B2A4A",
+                          "content": "Skincare",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "GXoFk",
+                          "fill": "#5A6378",
+                          "content": "Anti-aging powered by SenePlex",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Jq0Cl",
+                  "name": "cat2",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k05fW",
+                      "name": "cat2img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1774926559845.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "aK6ES",
+                      "name": "cat2text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rjP2X",
+                          "fill": "#1B2A4A",
+                          "content": "LipSense",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PkT4w",
+                          "fill": "#5A6378",
+                          "content": "Color that lasts up to 18 hours",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vjA7k",
+                  "name": "cat3",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "83GCB",
+                      "name": "cat3img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1774926572525.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eMf7B",
+                      "name": "cat3text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iCHOf",
+                          "fill": "#1B2A4A",
+                          "content": "Cosmetics",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "TD0df",
+                          "fill": "#5A6378",
+                          "content": "Long-lasting, anti-aging makeup",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XEZVv",
+                  "name": "cat4",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "g9JIY",
+                      "name": "cat4img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "./images/generated-1774926596835.png",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vO28D",
+                      "name": "cat4text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Wluw9",
+                          "fill": "#1B2A4A",
+                          "content": "Body & Sun",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PxviU",
+                          "fill": "#5A6378",
+                          "content": "Head-to-toe radiant care",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "swxYa",
+                  "name": "cat2",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "5ixNi",
+                      "name": "cat2img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#D4B872"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8jROz",
+                      "name": "cat2text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "7FoYa",
+                          "fill": "#1B2A4A",
+                          "content": "LipSense",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y36cL",
+                          "fill": "#5A6378",
+                          "content": "Color that lasts up to 18 hours",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Gbjsi",
+                  "name": "cat3",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "W28lu",
+                      "name": "cat3img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#C5A55A"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TdfPJ",
+                      "name": "cat3text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oPbpv",
+                          "fill": "#1B2A4A",
+                          "content": "Cosmetics",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PNxkG",
+                          "fill": "#5A6378",
+                          "content": "Long-lasting, anti-aging makeup",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ye3Ib",
+                  "name": "cat4",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KLBoB",
+                      "name": "cat4img",
+                      "width": "fill_container",
+                      "height": 180,
+                      "fill": "#C44569"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5XK2D",
+                      "name": "cat4text",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        16,
+                        20
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iVza0",
+                          "fill": "#1B2A4A",
+                          "content": "Body & Sun",
+                          "fontFamily": "Playfair Display",
+                          "fontSize": 20,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "d4V25",
+                          "fill": "#5A6378",
+                          "content": "Head-to-toe radiant care",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LCbMW",
+          "name": "ScienceTeaser",
+          "width": "fill_container",
+          "fill": "#1B2A4A",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            80,
+            60
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "ZEjXA",
+              "name": "sciLabel",
+              "fill": "#C5A55A",
+              "content": "THE SCIENCE BEHIND THE BEAUTY",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "SUnne",
+              "name": "sciHead",
+              "fill": "#FFFFFF",
+              "content": "Powered by SenePlex Complex",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 36,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Zwgkq",
+              "name": "sciDesc",
+              "fill": "#F5F0E8",
+              "textGrowth": "fixed-width",
+              "width": 700,
+              "content": "Clinically proven to increase cellular renewal by 23.3%, boost moisture by 54.2%, and enhance collagen synthesis by 168%.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "Fx8JM",
+              "name": "statsRow",
+              "width": "fill_container",
+              "gap": 32,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "siQKl",
+                  "name": "s1",
+                  "width": 160,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JMh8u",
+                      "fill": "#C5A55A",
+                      "content": "23.3%",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 40,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jgRcB",
+                      "fill": "#F5F0E8",
+                      "content": "Cellular Renewal",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vEwk1",
+                  "name": "s2",
+                  "width": 160,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "1vd0Z",
+                      "fill": "#C5A55A",
+                      "content": "54.2%",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 40,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iXUXq",
+                      "fill": "#F5F0E8",
+                      "content": "Moisture Increase",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bntPn",
+                  "name": "s3",
+                  "width": 160,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fzQex",
+                      "fill": "#C5A55A",
+                      "content": "168%",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 40,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JHafT",
+                      "fill": "#F5F0E8",
+                      "content": "Collagen Synthesis",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "evaXq",
+                  "name": "s4",
+                  "width": 160,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RAhy0",
+                      "fill": "#C5A55A",
+                      "content": "45.1%",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 40,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "t0vNN",
+                      "fill": "#F5F0E8",
+                      "content": "Skin Smoothness",
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ckPjB",
+          "name": "CTA",
+          "width": "fill_container",
+          "fill": "#F5F0E8",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 60,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "LZFpC",
+              "fill": "#1B2A4A",
+              "content": "Ready to Experience the Difference?",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "hDrW4",
+              "fill": "#5A6378",
+              "content": "Book a Glamour Demo with Lee or browse the full product catalog.",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "MhpyW",
+              "name": "ctaBtns",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "7Ikye",
+                  "name": "ctab1",
+                  "fill": "#C44569",
+                  "cornerRadius": 4,
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LiXCp",
+                      "fill": "#FFFFFF",
+                      "content": "Contact Lee",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1Mt0A",
+                  "name": "ctab2",
+                  "cornerRadius": 4,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#1B2A4A"
+                  },
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zxU9k",
+                      "fill": "#1B2A4A",
+                      "content": "View Products",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "39Qw6",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "y5tcD",
+              "fill": "#F5F0E8",
+              "content": "© 2026 LipsXOXO — Lee Blakeney, Independent SeneGence Distributor",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "6JZsq",
+              "fill": "#C5A55A",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "7h8Lj",
+      "x": 7180,
+      "y": 0,
+      "name": "LipsXOXO-Products",
+      "width": 1440,
+      "fill": "#FDFBF7",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "pbCRk",
+          "name": "Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "xT8vQ",
+              "fill": "#C5A55A",
+              "content": "LipsXOXO",
+              "fontFamily": "Playfair Display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "Ye8pR",
+              "name": "pLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "KMSuW",
+                  "fill": "#C5A55A",
+                  "content": "PRODUCTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "k6u56",
+                  "fill": "#FFFFFF",
+                  "content": "COLLECTIONS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "RtMDe",
+                  "fill": "#FFFFFF",
+                  "content": "THE SCIENCE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "QI6Go",
+                  "fill": "#FFFFFF",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IbUgk",
+          "name": "ProductsHero",
+          "width": "fill_container",
+          "height": 200,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2A4A",
+                "position": 0
+              },
+              {
+                "color": "#2A3F6B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "YWrTe",
+              "fill": "#C5A55A",
+              "content": "OUR PRODUCTS",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "FzlDM",
+              "fill": "#FFFFFF",
+              "content": "The Complete SeneGence Collection",
+              "fontFamily": "Playfair Display",
+              "fontSize": 40,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "uMXIH",
+              "fill": "#F5F0E8",
+              "content": "70+ products across skincare, cosmetics, lip color, bodycare, suncare, and fragrance.",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "2PzaH",
+          "name": "CategoryTabs",
+          "width": "fill_container",
+          "fill": "#FDFBF7",
+          "stroke": {
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E2D6"
+          },
+          "padding": [
+            0,
+            60
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "pKMAL",
+              "name": "t1",
+              "fill": "#1B2A4A",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "09sRw",
+                  "fill": "#FFFFFF",
+                  "content": "Skincare",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AshVm",
+              "name": "t2",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jSipW",
+                  "fill": "#5A6378",
+                  "content": "Solutions",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "9IZez",
+              "name": "t3",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Sfsrl",
+                  "fill": "#5A6378",
+                  "content": "Cosmetics",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HA0tA",
+              "name": "t4",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "7Wg7m",
+                  "fill": "#5A6378",
+                  "content": "LipSense",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "xr2hB",
+              "name": "t5",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "7kghn",
+                  "fill": "#5A6378",
+                  "content": "Bodycare",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1IDZn",
+              "name": "t6",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dRY1a",
+                  "fill": "#5A6378",
+                  "content": "Suncare",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "DPuvn",
+              "name": "t7",
+              "padding": [
+                16,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DDbov",
+                  "fill": "#5A6378",
+                  "content": "Fragrance",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "igRf9",
+          "name": "ProductGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            40,
+            60
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "K8b2U",
+              "name": "row1",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "HFvpC",
+                  "name": "p1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tAFQt",
+                      "name": "p1img",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "UbSMX",
+                      "fill": "#1B2A4A",
+                      "content": "3-in-1 Cleanser",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "zdOCd",
+                      "fill": "#5A6378",
+                      "content": "4 oz / 120 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "h67Ea",
+                      "fill": "#C44569",
+                      "content": "$30",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yqt50",
+                  "name": "p2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "7Mwm0",
+                      "name": "p2img",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "cvrvk",
+                      "fill": "#1B2A4A",
+                      "content": "DayTime Moisturizer",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TaYGx",
+                      "fill": "#5A6378",
+                      "content": "1.5 oz / 45 mL · SPF 15",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4cZIJ",
+                      "fill": "#C44569",
+                      "content": "$50",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ieGrf",
+                  "name": "p3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9VXZr",
+                      "name": "p3img",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "RaPP1",
+                      "fill": "#1B2A4A",
+                      "content": "Evening Moisturizer",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IToH3",
+                      "fill": "#5A6378",
+                      "content": "1.5 oz / 45 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZAtjX",
+                      "fill": "#C44569",
+                      "content": "$60",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WP46l",
+                  "name": "p4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "RrBmG",
+                      "name": "p4img",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "fgMd9",
+                      "fill": "#1B2A4A",
+                      "content": "Climate Control",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "1SDwd",
+                      "fill": "#5A6378",
+                      "content": "1.5 oz / 45 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "89cS3",
+                      "fill": "#C44569",
+                      "content": "$60",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8PKN9",
+              "name": "row2",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "gaHlT",
+                  "name": "p5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CL2KD",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "yKDw4",
+                      "fill": "#1B2A4A",
+                      "content": "SeneSerum-C",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y1WL6",
+                      "fill": "#5A6378",
+                      "content": "1 oz / 30 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qNWYf",
+                      "fill": "#C44569",
+                      "content": "$65",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "MtIrx",
+                  "name": "p6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "4E4yM",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "TDydG",
+                      "fill": "#1B2A4A",
+                      "content": "EyeCrème",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "iFf4w",
+                      "fill": "#5A6378",
+                      "content": "0.5 oz / 15 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hGY47",
+                      "fill": "#C44569",
+                      "content": "$50",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mIlzX",
+                  "name": "p7",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "V0OaH",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "taODE",
+                      "fill": "#1B2A4A",
+                      "content": "EyeLuminator",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LmvKc",
+                      "fill": "#5A6378",
+                      "content": "0.5 oz / 15 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "46brj",
+                      "fill": "#C44569",
+                      "content": "$55",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "6Mw5U",
+                  "name": "p8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "w0GMR",
+                      "width": "fill_container",
+                      "height": 200,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "7nnN6",
+                      "fill": "#1B2A4A",
+                      "content": "Collagen Night Pak",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 16,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "St0xS",
+                      "fill": "#5A6378",
+                      "content": "2 oz / 60 mL",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wAs37",
+                      "fill": "#C44569",
+                      "content": "$85",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "NhwXo",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "qZimC",
+              "fill": "#F5F0E8",
+              "content": "© 2026 LipsXOXO — Lee Blakeney, Independent SeneGence Distributor",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "NWKzX",
+              "fill": "#C5A55A",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "kL2Os",
+      "x": 8680,
+      "y": 0,
+      "name": "LipsXOXO-Collections",
+      "width": 1440,
+      "fill": "#FDFBF7",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "jBvwZ",
+          "name": "Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "o5Rif",
+              "fill": "#C5A55A",
+              "content": "LipsXOXO",
+              "fontFamily": "Playfair Display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "7dZvD",
+              "name": "cLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nzOD8",
+                  "fill": "#FFFFFF",
+                  "content": "PRODUCTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "PQvjR",
+                  "fill": "#C5A55A",
+                  "content": "COLLECTIONS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "vKTqw",
+                  "fill": "#FFFFFF",
+                  "content": "THE SCIENCE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "9mEul",
+                  "fill": "#FFFFFF",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Gazsd",
+          "name": "CollectionsHero",
+          "width": "fill_container",
+          "height": 200,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2A4A",
+                "position": 0
+              },
+              {
+                "color": "#2A3F6B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "jR6EP",
+              "fill": "#C5A55A",
+              "content": "CURATED COLLECTIONS",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "ZpwaA",
+              "fill": "#FFFFFF",
+              "content": "Bundled Sets, Better Value",
+              "fontFamily": "Playfair Display",
+              "fontSize": 40,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "lWSy0",
+              "fill": "#F5F0E8",
+              "content": "Save when you shop our expertly curated product bundles.",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "O0boh",
+          "name": "CollGrid",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            40,
+            60
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "N4hCn",
+              "name": "cr1",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vJYYB",
+                  "name": "c1",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y3IYM",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "3OgLO",
+                      "fill": "#1B2A4A",
+                      "content": "SkinCare Collection",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Fajt6",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "3-in-1 Cleanser, DayTime Moisturizer, Evening Moisturizer, EyeCrème",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XI6cp",
+                      "name": "c1price",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uGSdi",
+                          "fill": "#C44569",
+                          "content": "$190",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "sDl1J",
+                          "name": "c1btn",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ox5uM",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tGsCC",
+                  "name": "c2",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "b7ZUd",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "fIH5i",
+                      "fill": "#1B2A4A",
+                      "content": "Advanced Anti-Aging",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "HM0Lp",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Climate Control, SeneSerum-C, Evening Moisturizer, Collagen Night Pak",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BrQU4",
+                      "name": "c2p",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CJCdR",
+                          "fill": "#C44569",
+                          "content": "$210",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "8FllL",
+                          "name": "c2b",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "B4ghU",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ESdN6",
+                  "name": "c3",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "0t7r6",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "mZnQJ",
+                      "fill": "#1B2A4A",
+                      "content": "LipSense Lip Collection",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Rlx0l",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "LipSense Shade, Glossy Gloss, Ooops! Remover",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qpcnK",
+                      "name": "c3p",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "noBht",
+                          "fill": "#C44569",
+                          "content": "$55",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lca0b",
+                          "name": "c3b",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "syXwt",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "McoLG",
+              "name": "cr2",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hceQO",
+                  "name": "c4",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hHg0f",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "K37RL",
+                      "fill": "#1B2A4A",
+                      "content": "MakeSense Original",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vFdId",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Foundation Shade, Pearlizer, Fooops! Color Remover",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wug0D",
+                      "name": "c4p",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xqHah",
+                          "fill": "#C44569",
+                          "content": "$120",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "0qJXH",
+                          "name": "c4b",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "3mUun",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SGdcL",
+                  "name": "c5",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LXRe0",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "ydGJz",
+                      "fill": "#1B2A4A",
+                      "content": "BodyCare Collection",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NUmVF",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Body Wash, Body Scrub, Body Lotion, Hand Cream, Body Pooof",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6twAn",
+                      "name": "c5p",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WFjDC",
+                          "fill": "#C44569",
+                          "content": "$105",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rBBid",
+                          "name": "c5b",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OvMbY",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tLu2B",
+                  "name": "c6",
+                  "width": "fill_container",
+                  "cornerRadius": 8,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "#E8E2D6"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JYck0",
+                      "width": "fill_container",
+                      "height": 160,
+                      "fill": "#F5F0E8",
+                      "cornerRadius": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "ou7Uc",
+                      "fill": "#1B2A4A",
+                      "content": "Abundance Travel Trio",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "OWUo2",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Fresh, Lush, and Bloom rollerball parfums",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SdWBB",
+                      "name": "c6p",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5foLm",
+                          "fill": "#C44569",
+                          "content": "$70",
+                          "fontFamily": "Inter",
+                          "fontSize": 22,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "69ZNJ",
+                          "name": "c6b",
+                          "fill": "#1B2A4A",
+                          "cornerRadius": 4,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zzLsn",
+                              "fill": "#FFFFFF",
+                              "content": "Ask Lee",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "auYPz",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "vA1Qj",
+              "fill": "#F5F0E8",
+              "content": "© 2026 LipsXOXO — Lee Blakeney, Independent SeneGence Distributor",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "xMxZy",
+              "fill": "#C5A55A",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "o1Qxs",
+      "x": 10180,
+      "y": 0,
+      "name": "LipsXOXO-Science",
+      "width": 1440,
+      "fill": "#FDFBF7",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "4kjFx",
+          "name": "Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "3rLGV",
+              "fill": "#C5A55A",
+              "content": "LipsXOXO",
+              "fontFamily": "Playfair Display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "eGBQz",
+              "name": "sLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kLHxZ",
+                  "fill": "#FFFFFF",
+                  "content": "PRODUCTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "yELsv",
+                  "fill": "#FFFFFF",
+                  "content": "COLLECTIONS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "isove",
+                  "fill": "#C5A55A",
+                  "content": "THE SCIENCE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "Hz7KL",
+                  "fill": "#FFFFFF",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uABs9",
+          "name": "ScienceHero",
+          "width": "fill_container",
+          "height": 280,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2A4A",
+                "position": 0
+              },
+              {
+                "color": "#2A3F6B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            0,
+            120
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "JTZZA",
+              "fill": "#C5A55A",
+              "content": "THE SCIENCE",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "jd8LI",
+              "fill": "#FFFFFF",
+              "content": "The SenePlex Complex Difference",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 44,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "WzKku",
+              "fill": "#F5F0E8",
+              "content": "Revolutionary anti-aging technology backed by clinical research.",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "0iCPa",
+          "name": "Stats",
+          "width": "fill_container",
+          "gap": 24,
+          "padding": 60,
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ILpzz",
+              "name": "st1",
+              "width": "fill_container",
+              "fill": "#F5F0E8",
+              "cornerRadius": 8,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O2p1E",
+                  "fill": "#C44569",
+                  "content": "23.3%",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "jhBgn",
+                  "fill": "#1B2A4A",
+                  "content": "Cellular Renewal Increase",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ieVIT",
+              "name": "st2",
+              "width": "fill_container",
+              "fill": "#F5F0E8",
+              "cornerRadius": 8,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X3Kwq",
+                  "fill": "#C44569",
+                  "content": "54.2%",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "gWoNS",
+                  "fill": "#1B2A4A",
+                  "content": "Moisture Increase",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "VBNBM",
+              "name": "st3",
+              "width": "fill_container",
+              "fill": "#F5F0E8",
+              "cornerRadius": 8,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eeOdq",
+                  "fill": "#C44569",
+                  "content": "168%",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "3Kwac",
+                  "fill": "#1B2A4A",
+                  "content": "Collagen Synthesis",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "0PbQq",
+              "name": "st4",
+              "width": "fill_container",
+              "fill": "#F5F0E8",
+              "cornerRadius": 8,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CLQzG",
+                  "fill": "#C44569",
+                  "content": "45.1%",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 48,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "7QoMk",
+                  "fill": "#1B2A4A",
+                  "content": "Skin Smoothness",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XR5TI",
+          "name": "SciBody",
+          "width": "fill_container",
+          "gap": 60,
+          "padding": 60,
+          "children": [
+            {
+              "type": "frame",
+              "id": "E8hvd",
+              "name": "sciText",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QDMNo",
+                  "fill": "#1B2A4A",
+                  "content": "What is SenePlex Complex?",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "EmzKu",
+                  "fill": "#5A6378",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "SenePlex Complex is SeneGence's proprietary anti-aging technology, present across every product line. It works at the cellular level to accelerate skin renewal and boost your body's natural collagen production.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "rEU7W",
+                  "fill": "#1B2A4A",
+                  "content": "How It Works",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "QLdct",
+                  "fill": "#5A6378",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Through kinetic enzyme technology, SenePlex Complex stimulates cellular renewal at a rate far beyond what aging skin achieves naturally. Clinical trials showed dramatic improvements across all key skin health metrics within weeks of consistent use.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WNLrZ",
+              "name": "sciImg",
+              "width": "fill_container",
+              "height": 400,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "./images/generated-1774926974972.png",
+                "mode": "fill"
+              },
+              "cornerRadius": 12
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "AcgGL",
+          "name": "SciCTA",
+          "width": "fill_container",
+          "fill": "#1B2A4A",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 60,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "dxyKN",
+              "fill": "#FFFFFF",
+              "content": "Experience the Science Yourself",
+              "textAlign": "center",
+              "fontFamily": "Playfair Display",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "CIXiQ",
+              "fill": "#F5F0E8",
+              "content": "Book a complimentary Glamour Demo with Lee and see SenePlex in action.",
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "udA6V",
+              "name": "sciBtn",
+              "fill": "#C44569",
+              "cornerRadius": 4,
+              "padding": [
+                16,
+                40
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fahNU",
+                  "fill": "#FFFFFF",
+                  "content": "Book a Demo",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "k65rR",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Ei8AG",
+              "fill": "#F5F0E8",
+              "content": "© 2026 LipsXOXO — Lee Blakeney, Independent SeneGence Distributor",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "RASr5",
+              "fill": "#C5A55A",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "WQqqv",
+      "x": 11680,
+      "y": 0,
+      "name": "LipsXOXO-Contact",
+      "width": 1440,
+      "fill": "#FDFBF7",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "zk4oG",
+          "name": "Nav",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "RUFDK",
+              "fill": "#C5A55A",
+              "content": "LipsXOXO",
+              "fontFamily": "Playfair Display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "M5Ss2",
+              "name": "coLinks",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TS83u",
+                  "fill": "#FFFFFF",
+                  "content": "PRODUCTS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "wxin4",
+                  "fill": "#FFFFFF",
+                  "content": "COLLECTIONS",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "AUxVf",
+                  "fill": "#FFFFFF",
+                  "content": "THE SCIENCE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "6Wg2p",
+                  "fill": "#C5A55A",
+                  "content": "CONTACT",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Tq6DP",
+          "name": "ContactHero",
+          "width": "fill_container",
+          "height": 200,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#1B2A4A",
+                "position": 0
+              },
+              {
+                "color": "#2A3F6B",
+                "position": 1
+              }
+            ]
+          },
+          "layout": "vertical",
+          "gap": 12,
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "fKpPc",
+              "fill": "#C5A55A",
+              "content": "GET IN TOUCH",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "sVMld",
+              "fill": "#FFFFFF",
+              "content": "Connect with Lee",
+              "fontFamily": "Playfair Display",
+              "fontSize": 40,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "Psj5x",
+              "fill": "#F5F0E8",
+              "content": "Book a demo, ask about products, or learn about becoming a distributor.",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "V0gMo",
+          "name": "ContactBody",
+          "width": "fill_container",
+          "gap": 60,
+          "padding": 60,
+          "children": [
+            {
+              "type": "frame",
+              "id": "1RWav",
+              "name": "formCol",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X5Gr4",
+                  "fill": "#1B2A4A",
+                  "content": "Send a Message",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "XVm6b",
+                  "name": "nameField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "HtPhm",
+                      "fill": "#1B2A4A",
+                      "content": "Name",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6186U",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E2D6"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GfEZE",
+                  "name": "emailField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RyVyb",
+                      "fill": "#1B2A4A",
+                      "content": "Email",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Gxn5d",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E2D6"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "alignItems": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T4BpO",
+                  "name": "phoneField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Xqyx6",
+                      "fill": "#1B2A4A",
+                      "content": "Phone",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "74tZK",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E2D6"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nXUP8",
+                  "name": "intField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eaHSl",
+                      "fill": "#1B2A4A",
+                      "content": "I'm interested in...",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N5LUQ",
+                      "name": "selFrame",
+                      "width": "fill_container",
+                      "height": 44,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E2D6"
+                      },
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "1FFyJ",
+                          "fill": "#5A6378",
+                          "content": "Products",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "8BJQG",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "#5A6378"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "WS6Yg",
+                  "name": "msgField",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oSOpi",
+                      "fill": "#1B2A4A",
+                      "content": "Message",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vNQRE",
+                      "width": "fill_container",
+                      "height": 120,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 4,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#E8E2D6"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V3KBC",
+                  "name": "submitBtn",
+                  "fill": "#C44569",
+                  "cornerRadius": 4,
+                  "padding": [
+                    16,
+                    40
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GfIGE",
+                      "fill": "#FFFFFF",
+                      "content": "Send Message",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Nupo3",
+              "name": "infoCol",
+              "width": 400,
+              "layout": "vertical",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YY717",
+                  "fill": "#1B2A4A",
+                  "content": "Lee Blakeney",
+                  "fontFamily": "Playfair Display",
+                  "fontSize": 28,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "434fA",
+                  "fill": "#C5A55A",
+                  "content": "Independent SeneGence Distributor",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "EONbK",
+                  "fill": "#5A6378",
+                  "textGrowth": "fixed-width",
+                  "width": 400,
+                  "content": "Whether you're curious about a product, want to host a Glamour Demo, or are interested in joining as a distributor — I'd love to hear from you.",
+                  "lineHeight": 1.7,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "lisRy",
+                  "name": "demoBox",
+                  "width": "fill_container",
+                  "fill": "#F5F0E8",
+                  "cornerRadius": 8,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OlPBz",
+                      "fill": "#1B2A4A",
+                      "content": "Book a Glamour Demo",
+                      "fontFamily": "Playfair Display",
+                      "fontSize": 20,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gWmMx",
+                      "fill": "#5A6378",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Host a demo and earn 10–30% off your personal order based on total sales.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "EwVjQ",
+          "name": "Footer",
+          "width": "fill_container",
+          "height": 60,
+          "fill": "#1B2A4A",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "YjTGj",
+              "fill": "#F5F0E8",
+              "content": "© 2026 LipsXOXO — Lee Blakeney, Independent SeneGence Distributor",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "RCMm9",
+              "fill": "#C5A55A",
+              "content": "Designed by KennethJackson.Tech",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
