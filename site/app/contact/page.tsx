@@ -1,8 +1,11 @@
 import Navigation from "@/app/components/Navigation";
 import Footer from "@/app/components/Footer";
-import ContactForm from "@/app/components/ContactForm";
+import { getForm, GONZO_API_BASE, GONZO_ORG_SLUG } from "@/lib/gonzo";
+import GonzoForm from "@/app/components/gonzo-form";
 
-export default function ContactPage() {
+export default async function ContactPage() {
+  const form = await getForm("contact");
+
   return (
     <>
       <Navigation activePage="CONTACT" />
@@ -27,7 +30,22 @@ export default function ContactPage() {
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-[1fr_400px] gap-12">
           {/* Form */}
           <div>
-            <ContactForm />
+            <h2 className="font-heading text-2xl font-bold text-fg-primary mb-6">Send a Message</h2>
+            {form ? (
+              <GonzoForm
+                form={form}
+                apiBase={GONZO_API_BASE}
+                orgSlug={GONZO_ORG_SLUG}
+              />
+            ) : (
+              <p className="text-fg-secondary text-sm">
+                Our online form is temporarily unavailable. Please email{" "}
+                <a href="mailto:lee@eearena.com" className="text-accent-primary hover:underline">
+                  lee@eearena.com
+                </a>
+                {" "}directly.
+              </p>
+            )}
           </div>
 
           {/* Sidebar */}
